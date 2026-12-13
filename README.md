@@ -3,40 +3,38 @@
 ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=pllap&show_icons=true&theme=github_dark)
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C181%20hrs%2051%20mins-blue?style=flat)
-
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-0-blue?style=flat)
 
 **🐱 My GitHub Data** 
 
-> 📦 63.9 kB Used in GitHub's Storage 
+> 📦 64.3 kB Used in GitHub's Storage 
  > 
-> 🏆 3 Contributions in the Year 2026
+> 🏆 6 Contributions in the Year 2026
  > 
 > 🚫 Not Opted to Hire
  > 
-> 📜 30 Public Repositories 
+> 📜 31 Public Repositories 
  > 
 > 🔑 21 Private Repositories 
  > 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                82 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.41 % 
-🌆 Daytime                267 commits         ████████░░░░░░░░░░░░░░░░░   30.65 % 
-🌃 Evening                346 commits         ██████████░░░░░░░░░░░░░░░   39.72 % 
-🌙 Night                  176 commits         █████░░░░░░░░░░░░░░░░░░░░   20.21 % 
+🌞 Morning                82 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.39 % 
+🌆 Daytime                267 commits         ████████░░░░░░░░░░░░░░░░░   30.58 % 
+🌃 Evening                346 commits         ██████████░░░░░░░░░░░░░░░   39.63 % 
+🌙 Night                  178 commits         █████░░░░░░░░░░░░░░░░░░░░   20.39 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   97 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-Tuesday                  130 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.93 % 
-Wednesday                213 commits         ██████░░░░░░░░░░░░░░░░░░░   24.45 % 
-Thursday                 137 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.73 % 
-Friday                   124 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.24 % 
-Saturday                 102 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.71 % 
-Sunday                   68 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.81 % 
+Monday                   97 commits          ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
+Tuesday                  130 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.89 % 
+Wednesday                213 commits         ██████░░░░░░░░░░░░░░░░░░░   24.40 % 
+Thursday                 137 commits         ████░░░░░░░░░░░░░░░░░░░░░   15.69 % 
+Friday                   124 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.20 % 
+Saturday                 104 commits         ███░░░░░░░░░░░░░░░░░░░░░░   11.91 % 
+Sunday                   68 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   07.79 % 
 ```
 
 
@@ -67,11 +65,11 @@ No AI Coding Activity Tracked This Week
 **I Mostly Code in Java** 
 
 ```text
-Java                     16 repos            █████████████░░░░░░░░░░░░   51.61 % 
-C#                       4 repos             ███░░░░░░░░░░░░░░░░░░░░░░   12.90 % 
-JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.68 % 
-Kotlin                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
-HTML                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.45 % 
+Java                     16 repos            ████████████░░░░░░░░░░░░░   50.00 % 
+C#                       5 repos             ████░░░░░░░░░░░░░░░░░░░░░   15.62 % 
+JavaScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   09.38 % 
+Kotlin                   2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+HTML                     2 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
 ```
 
 
@@ -81,7 +79,7 @@ HTML                     2 repos             ██░░░░░░░░░�
 ![Lines of Code chart](https://raw.githubusercontent.com/pllap/pllap/main/assets/bar_graph.png)
 
 
- Last Updated on 01/11/2026 00:00:41 UTC
+ Last Updated on 13/12/2026 00:27:44 UTC
 <!--END_SECTION:waka-->
 
 
